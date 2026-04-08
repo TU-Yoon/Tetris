@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UnityProject\\Tetris\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2BFFF02-D087-DB1A-C7FE-6538A965A290}|Assembly-CSharp.csproj|D:\\UnityProject\\Tetris\\assets\\script\\blockspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2BFFF02-D087-DB1A-C7FE-6538A965A290}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\blockspawner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2BFFF02-D087-DB1A-C7FE-6538A965A290}|Assembly-CSharp.csproj|d:\\unityproject\\tetris\\assets\\script\\lobbymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2BFFF02-D087-DB1A-C7FE-6538A965A290}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\lobbymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2BFFF02-D087-DB1A-C7FE-6538A965A290}|Assembly-CSharp.csproj|d:\\unityproject\\tetris\\assets\\script\\blockcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D2BFFF02-D087-DB1A-C7FE-6538A965A290}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\blockcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LobbyManager.cs",
+              "DocumentMoniker": "D:\\UnityProject\\Tetris\\Assets\\Script\\LobbyManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\LobbyManager.cs",
+              "ToolTip": "D:\\UnityProject\\Tetris\\Assets\\Script\\LobbyManager.cs",
+              "RelativeToolTip": "Assets\\Script\\LobbyManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T20:09:03.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BlockSpawner.cs",
+              "DocumentMoniker": "D:\\UnityProject\\Tetris\\Assets\\Script\\BlockSpawner.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\BlockSpawner.cs",
+              "ToolTip": "D:\\UnityProject\\Tetris\\Assets\\Script\\BlockSpawner.cs",
+              "RelativeToolTip": "Assets\\Script\\BlockSpawner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T17:51:58.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BlockController.cs",
+              "DocumentMoniker": "D:\\UnityProject\\Tetris\\Assets\\Script\\BlockController.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\BlockController.cs",
+              "ToolTip": "D:\\UnityProject\\Tetris\\Assets\\Script\\BlockController.cs",
+              "RelativeToolTip": "Assets\\Script\\BlockController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAqwHkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T16:29:20.659Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
